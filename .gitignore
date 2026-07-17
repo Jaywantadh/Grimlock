@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs & temporary runtime outputs
+Logs/
+*.jsonl
+*.txt
+smoke-test-*.jsonl
+
+# Environment & OS files
+.DS_Store
+Thumbs.db
+*.log
